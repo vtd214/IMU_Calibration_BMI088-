@@ -1,0 +1,16 @@
+name: Validate Studio
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm run check
+      - run: npm test
+      - run: node --check src/app.js
+      - run: gcc -Wall -Wextra -Werror -std=c99 -I firmware/stm32 tests/logger_test.c firmware/stm32/imu_ascii_logger.c -o /tmp/logger_test && /tmp/logger_test

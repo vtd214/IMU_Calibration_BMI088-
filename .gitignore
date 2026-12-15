@@ -1,0 +1,11 @@
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.env
+*.user
+recordings/
+results/
+calibration_params.json
+imu_calibration.h
