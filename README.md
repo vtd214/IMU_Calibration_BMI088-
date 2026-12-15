@@ -3,7 +3,11 @@
 **Portable sensor-calibration workbench for STM32 and Bosch BMI088.**
 
 TIV IMU Calibration Studio provides a browser-based workflow for acquiring, analyzing and calibrating six-axis IMU measurements before integration into a ROS 2 mobile robot. The portable Windows edition runs through a local PowerShell launcher and an existing Chromium-based browser; all measurement processing occurs locally.
+## Application Preview
 
+![TIV IMU Calibration Studio Dashboard](assets/screenshots/dashboard.png)
+
+*Real-time six-axis IMU monitoring in demonstration mode.*
 ## Features
 
 - Live six-axis IMU telemetry via Web Serial (STM32 USB–UART/VCP)
